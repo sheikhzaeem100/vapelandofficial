@@ -179,7 +179,7 @@ function AdminShell() {
   if (!state.user) return <Navigate to="/admin/login" replace />;
   if (!contextValue) return <Spinner label="Loading dashboard…" />;
 
-  const resources = [...state.schema.resources].sort(
+  const resources = [...contextValue.schema.resources].sort(
     (a, b) => RESOURCE_ORDER.indexOf(a.key) - RESOURCE_ORDER.indexOf(b.key),
   );
 

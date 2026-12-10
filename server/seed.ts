@@ -569,7 +569,7 @@ const FAQS: [string, string, string][] = [
   ],
 ];
 
-const PAGES: [string, string, string, string, string, string][] = [
+const PAGES: [string, string, string, string, string, string, string][] = [
   [
     'about',
     'About VAPELAND',
@@ -822,11 +822,11 @@ export async function seed(db: DB): Promise<void> {
   }
 
   if ((await count('pages')) === 0) {
-    for (const [slug, title, intro, body, metaTitle, metaDescription] of PAGES) {
+    for (const [slug, title, tagline, lead, body, metaTitle, metaDescription] of PAGES) {
       await db.run(
         `INSERT INTO pages (slug, title, intro, body, meta_title, meta_description)
          VALUES (?, ?, ?, ?, ?, ?)`,
-        [slug, title, intro, body, metaTitle, metaDescription],
+        [slug, title, tagline, `${lead}\n\n${body}`, metaTitle, metaDescription],
       );
     }
   }
