@@ -13,6 +13,7 @@
     "build": "vite build",
     "start": "tsx server/index.ts",
     "seed": "tsx server/seed-cli.ts",
+    "migrations": "tsx scripts/gen-migration.ts",
     "typecheck": "tsc --noEmit",
     "art": "node scripts/generate-art.mjs",
     "cf:dev": "wrangler dev",
