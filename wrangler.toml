@@ -1,0 +1,28 @@
+name = "vapeland"
+main = "worker.ts"
+compatibility_date = "2025-09-01"
+compatibility_flags = ["nodejs_compat"]
+workers_dev = true
+
+# Built React client is uploaded as static assets and served by the ASSETS binding.
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "vapeland"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
+migrations_dir = "migrations"
+
+[[r2_buckets]]
+binding = "BUCKET"
+bucket_name = "vapeland-media"
+
+[vars]
+# Session signing secret: set with `wrangler secret put SESSION_SECRET` in production.
+# SESSION_SECRET = ""
+
+[observability]
+enabled = true
