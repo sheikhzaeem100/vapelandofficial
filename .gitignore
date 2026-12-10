@@ -1,0 +1,15 @@
+node_modules
+dist
+dist-ssr
+.data
+.data-test
+.env
+.env.local
+.env.*.local
+*.log
+npm-debug.log*
+.DS_Store
+.wrangler
+.vercel
+coverage
+*.tsbuildinfo
