@@ -8,7 +8,7 @@ import {
   type FormEvent,
   type ReactNode,
 } from 'react';
-import { Link, NavLink, Navigate, Outlet, Route, Routes, useNavigate } from 'react-router-dom';
+import { Link, NavLink, Navigate, Outlet, Route, Routes, useNavigate, useParams } from 'react-router-dom';
 import type { AdminSchema, AdminUser } from '@shared/types';
 import { Wordmark } from '../components/Wordmark';
 import { api } from '../lib/api';
@@ -286,6 +286,35 @@ function AdminShell() {
   );
 }
 
+/**
+ * Friendly deep links such as /admin/products reach the matching resource screen
+ * instead of silently dropping the visitor back on the overview.
+ */
+const ADMIN_DEEP_LINKS: Record<string, string> = {
+  products: 'products',
+  product: 'products',
+  categories: 'categories',
+  category: 'categories',
+  brands: 'brands',
+  brand: 'brands',
+  banners: 'banners',
+  sections: 'sections',
+  faqs: 'faqs',
+  faq: 'faqs',
+  stores: 'stores',
+  store: 'stores',
+  pages: 'pages',
+  page: 'pages',
+  users: 'users',
+  team: 'users',
+};
+
+function AdminDeepLinkRedirect() {
+  const { section } = useParams();
+  const target = ADMIN_DEEP_LINKS[(section ?? '').toLowerCase()];
+  return <Navigate to={target ? `/admin/c/${target}` : '/admin'} replace />;
+}
+
 export function AdminApp() {
   return (
     <Routes>
@@ -296,6 +325,7 @@ export function AdminApp() {
         <Route path="messages" element={<MessagesPage />} />
         <Route path="media" element={<MediaPage />} />
         <Route path="settings" element={<SettingsPage />} />
+        <Route path=":section" element={<AdminDeepLinkRedirect />} />
         <Route path="*" element={<Navigate to="/admin" replace />} />
       </Route>
     </Routes>
