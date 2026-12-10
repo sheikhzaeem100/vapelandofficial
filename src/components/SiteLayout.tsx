@@ -1,7 +1,24 @@
-import { Outlet, ScrollRestoration } from 'react-router-dom';
+import { useEffect } from 'react';
+import { Outlet, useLocation } from 'react-router-dom';
 import { AgeGate } from './AgeGate';
 import { SiteFooter } from './SiteFooter';
 import { SiteHeader } from './SiteHeader';
+
+/**
+ * Restores scroll position on navigation. The app uses the declarative
+ * <BrowserRouter>/<Routes> API, so react-router's <ScrollRestoration />
+ * (which requires a data router) cannot be used here.
+ */
+function ScrollToTop() {
+  const { pathname, search } = useLocation();
+
+  useEffect(() => {
+    if (typeof window === 'undefined') return;
+    window.scrollTo({ top: 0, left: 0, behavior: 'auto' });
+  }, [pathname, search]);
+
+  return null;
+}
 
 export function SiteLayout() {
   return (
@@ -18,7 +35,7 @@ export function SiteLayout() {
       </main>
       <SiteFooter />
       <AgeGate />
-      <ScrollRestoration />
+      <ScrollToTop />
     </div>
   );
 }
