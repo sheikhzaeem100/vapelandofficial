@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100" width="900" height="1100" role="img" aria-label="SAKURA">
+  <defs>
+    <linearGradient id="metal-30z3da" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2A3140"/>
+      <stop offset="35%" stop-color="#141A24"/>
+      <stop offset="55%" stop-color="#3A4354"/>
+      <stop offset="100%" stop-color="#0B0F16"/>
+    </linearGradient>
+    <linearGradient id="accent-30z3da" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDA4AF"/>
+      <stop offset="100%" stop-color="#E11D48"/>
+    </linearGradient>
+    <linearGradient id="glass-30z3da" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDA4AF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#E11D48" stop-opacity="0.08"/>
+    </linearGradient>
+    <radialGradient id="glow-30z3da" cx="50%" cy="38%" r="52%">
+      <stop offset="0%" stop-color="#FDA4AF" stop-opacity="0.42"/>
+      <stop offset="55%" stop-color="#E11D48" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="floor-30z3da" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FDA4AF" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#FDA4AF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid-30z3da" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M60 0H0V60" fill="none" stroke="rgba(255,255,255,0.045)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="1100" fill="#06080D"/>
+  <rect width="900" height="1100" fill="url(#grid-30z3da)"/>
+  <ellipse cx="450" cy="418" rx="558" ry="462" fill="url(#glow-30z3da)"/>
+  <ellipse cx="450" cy="913" rx="270" ry="49.5" fill="url(#floor-30z3da)"/>
+  <defs><filter id="soft-30z3da" x="-40%" y="-40%" width="180%" height="180%">
+    <feDropShadow dx="0" dy="26" stdDeviation="26" flood-color="#000" flood-opacity="0.65"/>
+  </filter></defs>
+  
+    <g filter="url(#soft-30z3da)">
+      <rect x="390" y="330" width="120" height="380" rx="26" fill="url(#metal-30z3da)"/>
+      <rect x="390" y="330" width="120" height="380" rx="26" fill="none" stroke="rgba(255,255,255,0.16)"/>
+      <rect x="406" y="370" width="88" height="120" rx="16" fill="url(#glass-30z3da)"/>
+      <rect x="416" y="220" width="68" height="120" rx="20" fill="#0E1219" stroke="rgba(255,255,255,0.12)"/>
+      <rect x="424" y="228" width="52" height="86" rx="14" fill="url(#glass-30z3da)" opacity="0.8"/>
+      <rect x="410" y="540" width="80" height="8" rx="4" fill="url(#accent-30z3da)" opacity="0.75"/>
+      <rect x="424" y="580" width="52" height="6" rx="3" fill="rgba(255,255,255,0.22)"/>
+    </g>
+  <text x="450" y="1004" text-anchor="middle" font-family="Inter, system-ui, sans-serif"
+    font-size="26" letter-spacing="10" fill="rgba(255,255,255,0.82)">SAKURA</text>
+  <text x="450" y="1034" text-anchor="middle" font-family="Inter, system-ui, sans-serif"
+    font-size="15" letter-spacing="7" fill="#FDA4AF" opacity="0.85">VAPELAND</text>
+</svg>

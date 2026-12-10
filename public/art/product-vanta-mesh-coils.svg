@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100" width="900" height="1100" role="img" aria-label="MESH COILS">
+  <defs>
+    <linearGradient id="metal-szi53i" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2A3140"/>
+      <stop offset="35%" stop-color="#141A24"/>
+      <stop offset="55%" stop-color="#3A4354"/>
+      <stop offset="100%" stop-color="#0B0F16"/>
+    </linearGradient>
+    <linearGradient id="accent-szi53i" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F7D774"/>
+      <stop offset="100%" stop-color="#E0A93B"/>
+    </linearGradient>
+    <linearGradient id="glass-szi53i" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F7D774" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#E0A93B" stop-opacity="0.08"/>
+    </linearGradient>
+    <radialGradient id="glow-szi53i" cx="50%" cy="38%" r="52%">
+      <stop offset="0%" stop-color="#F7D774" stop-opacity="0.42"/>
+      <stop offset="55%" stop-color="#E0A93B" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="floor-szi53i" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F7D774" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#F7D774" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid-szi53i" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M60 0H0V60" fill="none" stroke="rgba(255,255,255,0.045)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="1100" fill="#06080D"/>
+  <rect width="900" height="1100" fill="url(#grid-szi53i)"/>
+  <ellipse cx="450" cy="418" rx="558" ry="462" fill="url(#glow-szi53i)"/>
+  <ellipse cx="450" cy="913" rx="270" ry="49.5" fill="url(#floor-szi53i)"/>
+  <defs><filter id="soft-szi53i" x="-40%" y="-40%" width="180%" height="180%">
+    <feDropShadow dx="0" dy="26" stdDeviation="26" flood-color="#000" flood-opacity="0.65"/>
+  </filter></defs>
+  
+    <g filter="url(#soft-szi53i)">
+      <rect x="330" y="370" width="240" height="300" rx="18" fill="url(#metal-szi53i)"/>
+      <rect x="330" y="370" width="240" height="300" rx="18" fill="none" stroke="rgba(255,255,255,0.16)"/>
+      <rect x="352" y="394" width="196" height="252" rx="12" fill="rgba(4,6,10,0.6)"/>
+      <circle cx="450" cy="500" r="64" fill="none" stroke="url(#accent-szi53i)" stroke-width="10" opacity="0.85"/>
+      <circle cx="450" cy="500" r="38" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="6"/>
+      <circle cx="450" cy="500" r="12" fill="url(#glass-szi53i)"/>
+      <rect x="390" y="586" width="120" height="8" rx="4" fill="rgba(255,255,255,0.3)"/>
+      <rect x="410" y="608" width="80" height="6" rx="3" fill="url(#accent-szi53i)" opacity="0.7"/>
+    </g>
+  <text x="450" y="1004" text-anchor="middle" font-family="Inter, system-ui, sans-serif"
+    font-size="26" letter-spacing="10" fill="rgba(255,255,255,0.82)">MESH COILS</text>
+  <text x="450" y="1034" text-anchor="middle" font-family="Inter, system-ui, sans-serif"
+    font-size="15" letter-spacing="7" fill="#F7D774" opacity="0.85">VAPELAND</text>
+</svg>

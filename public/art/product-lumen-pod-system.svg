@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100" width="900" height="1100" role="img" aria-label="LUMEN">
+  <defs>
+    <linearGradient id="metal-of4biz" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2A3140"/>
+      <stop offset="35%" stop-color="#141A24"/>
+      <stop offset="55%" stop-color="#3A4354"/>
+      <stop offset="100%" stop-color="#0B0F16"/>
+    </linearGradient>
+    <linearGradient id="accent-of4biz" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5CF2C0"/>
+      <stop offset="100%" stop-color="#2FD9A4"/>
+    </linearGradient>
+    <linearGradient id="glass-of4biz" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5CF2C0" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#2FD9A4" stop-opacity="0.08"/>
+    </linearGradient>
+    <radialGradient id="glow-of4biz" cx="50%" cy="38%" r="52%">
+      <stop offset="0%" stop-color="#5CF2C0" stop-opacity="0.42"/>
+      <stop offset="55%" stop-color="#2FD9A4" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="floor-of4biz" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#5CF2C0" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#5CF2C0" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid-of4biz" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M60 0H0V60" fill="none" stroke="rgba(255,255,255,0.045)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="1100" fill="#06080D"/>
+  <rect width="900" height="1100" fill="url(#grid-of4biz)"/>
+  <ellipse cx="450" cy="418" rx="558" ry="462" fill="url(#glow-of4biz)"/>
+  <ellipse cx="450" cy="913" rx="270" ry="49.5" fill="url(#floor-of4biz)"/>
+  <defs><filter id="soft-of4biz" x="-40%" y="-40%" width="180%" height="180%">
+    <feDropShadow dx="0" dy="26" stdDeviation="26" flood-color="#000" flood-opacity="0.65"/>
+  </filter></defs>
+  
+    <g filter="url(#soft-of4biz)">
+      <rect x="390" y="330" width="120" height="380" rx="26" fill="url(#metal-of4biz)"/>
+      <rect x="390" y="330" width="120" height="380" rx="26" fill="none" stroke="rgba(255,255,255,0.16)"/>
+      <rect x="406" y="370" width="88" height="120" rx="16" fill="url(#glass-of4biz)"/>
+      <rect x="416" y="220" width="68" height="120" rx="20" fill="#0E1219" stroke="rgba(255,255,255,0.12)"/>
+      <rect x="424" y="228" width="52" height="86" rx="14" fill="url(#glass-of4biz)" opacity="0.8"/>
+      <rect x="410" y="540" width="80" height="8" rx="4" fill="url(#accent-of4biz)" opacity="0.75"/>
+      <rect x="424" y="580" width="52" height="6" rx="3" fill="rgba(255,255,255,0.22)"/>
+    </g>
+  <text x="450" y="1004" text-anchor="middle" font-family="Inter, system-ui, sans-serif"
+    font-size="26" letter-spacing="10" fill="rgba(255,255,255,0.82)">LUMEN</text>
+  <text x="450" y="1034" text-anchor="middle" font-family="Inter, system-ui, sans-serif"
+    font-size="15" letter-spacing="7" fill="#5CF2C0" opacity="0.85">VAPELAND</text>
+</svg>

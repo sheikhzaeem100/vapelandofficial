@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100" width="900" height="1100" role="img" aria-label="ORCHARD">
+  <defs>
+    <linearGradient id="metal-8srnx8" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2A3140"/>
+      <stop offset="35%" stop-color="#141A24"/>
+      <stop offset="55%" stop-color="#3A4354"/>
+      <stop offset="100%" stop-color="#0B0F16"/>
+    </linearGradient>
+    <linearGradient id="accent-8srnx8" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F0ABFC"/>
+      <stop offset="100%" stop-color="#A21CAF"/>
+    </linearGradient>
+    <linearGradient id="glass-8srnx8" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F0ABFC" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#A21CAF" stop-opacity="0.08"/>
+    </linearGradient>
+    <radialGradient id="glow-8srnx8" cx="50%" cy="38%" r="52%">
+      <stop offset="0%" stop-color="#F0ABFC" stop-opacity="0.42"/>
+      <stop offset="55%" stop-color="#A21CAF" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="floor-8srnx8" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F0ABFC" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#F0ABFC" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid-8srnx8" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M60 0H0V60" fill="none" stroke="rgba(255,255,255,0.045)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="1100" fill="#06080D"/>
+  <rect width="900" height="1100" fill="url(#grid-8srnx8)"/>
+  <ellipse cx="450" cy="418" rx="558" ry="462" fill="url(#glow-8srnx8)"/>
+  <ellipse cx="450" cy="913" rx="270" ry="49.5" fill="url(#floor-8srnx8)"/>
+  <defs><filter id="soft-8srnx8" x="-40%" y="-40%" width="180%" height="180%">
+    <feDropShadow dx="0" dy="26" stdDeviation="26" flood-color="#000" flood-opacity="0.65"/>
+  </filter></defs>
+  
+    <g filter="url(#soft-8srnx8)">
+      <rect x="362" y="390" width="176" height="330" rx="30" fill="url(#metal-8srnx8)"/>
+      <rect x="362" y="390" width="176" height="330" rx="30" fill="none" stroke="rgba(255,255,255,0.14)"/>
+      <rect x="380" y="420" width="140" height="270" rx="20" fill="url(#glass-8srnx8)"/>
+      <rect x="416" y="310" width="68" height="86" rx="10" fill="#0E1219" stroke="rgba(255,255,255,0.16)"/>
+      <rect x="404" y="288" width="92" height="26" rx="10" fill="url(#metal-8srnx8)"/>
+      <rect x="388" y="530" width="124" height="86" rx="12" fill="rgba(4,6,10,0.72)" stroke="rgba(255,255,255,0.14)"/>
+      <rect x="406" y="554" width="88" height="8" rx="4" fill="url(#accent-8srnx8)" opacity="0.9"/>
+      <rect x="406" y="574" width="58" height="6" rx="3" fill="rgba(255,255,255,0.35)"/>
+      <rect x="406" y="590" width="70" height="6" rx="3" fill="rgba(255,255,255,0.2)"/>
+    </g>
+  <text x="450" y="1004" text-anchor="middle" font-family="Inter, system-ui, sans-serif"
+    font-size="26" letter-spacing="10" fill="rgba(255,255,255,0.82)">ORCHARD</text>
+  <text x="450" y="1034" text-anchor="middle" font-family="Inter, system-ui, sans-serif"
+    font-size="15" letter-spacing="7" fill="#F0ABFC" opacity="0.85">VAPELAND</text>
+</svg>

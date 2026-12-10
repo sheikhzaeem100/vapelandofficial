@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100" width="900" height="1100" role="img" aria-label="HALO 8000">
+  <defs>
+    <linearGradient id="metal-1i89w8" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2A3140"/>
+      <stop offset="35%" stop-color="#141A24"/>
+      <stop offset="55%" stop-color="#3A4354"/>
+      <stop offset="100%" stop-color="#0B0F16"/>
+    </linearGradient>
+    <linearGradient id="accent-1i89w8" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDA4AF"/>
+      <stop offset="100%" stop-color="#E11D48"/>
+    </linearGradient>
+    <linearGradient id="glass-1i89w8" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDA4AF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#E11D48" stop-opacity="0.08"/>
+    </linearGradient>
+    <radialGradient id="glow-1i89w8" cx="50%" cy="38%" r="52%">
+      <stop offset="0%" stop-color="#FDA4AF" stop-opacity="0.42"/>
+      <stop offset="55%" stop-color="#E11D48" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="floor-1i89w8" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FDA4AF" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#FDA4AF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid-1i89w8" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M60 0H0V60" fill="none" stroke="rgba(255,255,255,0.045)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="1100" fill="#06080D"/>
+  <rect width="900" height="1100" fill="url(#grid-1i89w8)"/>
+  <ellipse cx="450" cy="418" rx="558" ry="462" fill="url(#glow-1i89w8)"/>
+  <ellipse cx="450" cy="913" rx="270" ry="49.5" fill="url(#floor-1i89w8)"/>
+  <defs><filter id="soft-1i89w8" x="-40%" y="-40%" width="180%" height="180%">
+    <feDropShadow dx="0" dy="26" stdDeviation="26" flood-color="#000" flood-opacity="0.65"/>
+  </filter></defs>
+  
+    <g filter="url(#soft-1i89w8)">
+      <rect x="398" y="270" width="104" height="480" rx="52" fill="url(#metal-1i89w8)"/>
+      <rect x="398" y="270" width="104" height="480" rx="52" fill="none" stroke="rgba(255,255,255,0.14)"/>
+      <rect x="412" y="350" width="76" height="300" rx="38" fill="url(#glass-1i89w8)"/>
+      <rect x="430" y="232" width="40" height="46" rx="18" fill="url(#metal-1i89w8)"/>
+      <rect x="404" y="650" width="92" height="4" rx="2" fill="url(#accent-1i89w8)" opacity="0.9"/>
+      <circle cx="450" cy="725" r="10" fill="url(#accent-1i89w8)" opacity="0.85"/>
+    </g>
+  <text x="450" y="1004" text-anchor="middle" font-family="Inter, system-ui, sans-serif"
+    font-size="26" letter-spacing="10" fill="rgba(255,255,255,0.82)">HALO 8000</text>
+  <text x="450" y="1034" text-anchor="middle" font-family="Inter, system-ui, sans-serif"
+    font-size="15" letter-spacing="7" fill="#FDA4AF" opacity="0.85">VAPELAND</text>
+</svg>
