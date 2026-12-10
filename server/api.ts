@@ -425,7 +425,7 @@ export async function createApp(deps: AppDeps): Promise<Hono> {
     if (!key || key.includes('..')) return c.text('Not found', 404);
     const object = await storage.get(key);
     if (!object) return c.text('Not found', 404);
-    return new Response(object.body, {
+    return new Response(object.body as unknown as BodyInit, {
       headers: {
         'content-type': object.contentType,
         'cache-control': 'public, max-age=31536000, immutable',

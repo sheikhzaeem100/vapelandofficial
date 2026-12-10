@@ -50,7 +50,7 @@ async function pbkdf2(password: string, salt: Uint8Array, iterations: number): P
     'deriveBits',
   ]);
   const bits = await crypto.subtle.deriveBits(
-    { name: 'PBKDF2', salt, iterations, hash: 'SHA-256' },
+    { name: 'PBKDF2', salt: salt as unknown as BufferSource, iterations, hash: 'SHA-256' },
     key,
     256,
   );
@@ -115,7 +115,7 @@ export async function verifyToken(token: string, secret: string): Promise<Sessio
   const valid = await crypto.subtle.verify(
     'HMAC',
     await hmacKey(secret),
-    b64urlToBytes(signature),
+    b64urlToBytes(signature) as unknown as BufferSource,
     encoder.encode(`${header}.${body}`),
   );
   if (!valid) return null;
